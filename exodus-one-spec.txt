@@ -1,0 +1,41 @@
+EXODUS ONE — THE ROLLING CHASSIS (2026-12-22, the Captain's build)
+A separate build. The standard body for all our AI.
+The brain bay ships EMPTY — nothing installed in it.
+Standing height 5'9" — the Captain's height.
+
+SIZE AND SHAPE
+Quadruped, 12 actuators (3 per leg: hip abduction, hip pitch,
+knee). Body 1.6 m long x 0.62 m wide, ground clearance 0.6 m.
+Mass ~130 kg (287 lb). Payload bay rated 25 kg.
+For scale: Boston Dynamics Spot stands 0.61 m and weighs
+33.8 kg — Exodus One stands nearly three times taller.
+
+WHAT IT NEEDS TO RUN
+- POWER UNIT: yes. Dual hot-swap battery packs, 2 x 1.5 kWh
+  = 3 kWh total on a 48 V bus. Cruise draw ~900 W class:
+  about 90 minutes of hard work, 2.5-3 hours gentle.
+  Charger dock, 58 V class. (Spot carries 564 Wh for 33.8 kg;
+  Exodus One carries ~5x that for ~4x the mass.)
+- MOTION BOARD: gait and balance reflexes — chassis hardware.
+  The SEAT (brain bay) stays empty: one standard plug, power
+  + data, so any AI rides in the same body.
+- IMU (balance), foot force sensors, battery management.
+
+EVERYTHING THE BEST (the Captain's order)
+- ACTUATORS: hips and knees 229 Nm harmonic class x8
+  (MyActuator RH class, $2,463.50 street, Dec 2026);
+  hip abduction 120 Nm class x4 (RMD-X8 class, $1,053).
+- WIRE: PTFE-insulated silver-plated copper power runs;
+  silicone high-flex cable at every joint; shielded twisted
+  CAN-FD signal harness; MIL-spec connectors throughout.
+- HOSES: liquid-cooling loop for the actuators — stainless-
+  braided EPDM/silicone coolant lines, quick-disconnects;
+  braided conduit over every cable run.
+- FRAME: carbon fiber + 7075 aluminum.
+- FEET: grippy climbing pads (the furniture clause).
+
+THE LEDGER (street class, checked Dec 2026 — paper only)
+Actuators x12 ~$23,900 - Frame ~$6,000 - Batteries ~$4,000
+Cooling + hoses ~$1,500 - Harness ~$2,000
+Sensors + motion board ~$3,000 - Feet/panels/misc ~$1,600
+TOTAL ~$42,000 class. Nothing bought. Nothing installed.
