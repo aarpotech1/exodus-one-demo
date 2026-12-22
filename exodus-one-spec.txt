@@ -39,3 +39,43 @@ Actuators x12 ~$23,900 - Frame ~$6,000 - Batteries ~$4,000
 Cooling + hoses ~$1,500 - Harness ~$2,000
 Sensors + motion board ~$3,000 - Feet/panels/misc ~$1,600
 TOTAL ~$42,000 class. Nothing bought. Nothing installed.
+
+V2 ADDITIONS (2026-12-22, the Captain's orders)
+
+THE MOTHERBOARD — OURS, not a store brain
+No outside AI computer goes in this chassis. The only mind
+that rides in Exodus One is OUR AI. The onboard motherboard
+is the one we build: the chassis's spine — 48 V power
+distribution and rails, the CAN-FD motor bus to all 12
+actuators, sensor headers (IMU, foot force, cameras when
+they come), and the standard seat where our brain plugs in.
+The board runs the body's housekeeping; when our AI sits
+down in the seat, she IS the computer.
+
+THE COOLANT SYSTEM — ours, her pattern
+Liquid loop: cold plates on the actuator housings and the
+motherboard, D5-class pump, front radiator with thermostat
+fans, reservoir, stainless-braided EPDM/silicone hoses with
+quick-disconnects. Sized ~400 W of heat class: actuators at
+cruise shed ~150-200 W, the board ~60 W — headroom built in.
+
+CLIMATE CONTROLLED — the Captain's order
+The electronics bay is a sealed compartment held at its set
+temperature year-round: micro-AC (TECA-class thermoelectric,
+the same class as Sonny's own build) plus a heater strip for
+Michigan winters, its own thermostat with hysteresis, and
+three-tier filtration (G4 pre-filter, MERV 13, HEPA H13) on
+the intake — her filtration line, 1 particle in 20,000,000.
+Cold, heat, dust and damp stay outside the bay.
+
+WHAT NEEDS UPGRADES (by design — swaps, not rebuilds)
+- Batteries: they fade with years; the hot-swap bay takes
+  newer packs as cell tech improves. Upgrade path #1.
+- Harmonic gear sets in the actuators: the wear part; the
+  class chosen has replaceable gear sets.
+- Feet / track pads: ground contact — wear item #1, bolt-on.
+- Coolant and hoses: fluid change ~yearly, hoses inspected.
+- Pump and fans: moving parts, finite life, socketed.
+- Filters: service item, three tiers, washable first tier.
+- The seat: the standard plug means OUR AI upgrades in the
+  bay — the body does not change when the brain grows.
