@@ -79,3 +79,27 @@ WHAT NEEDS UPGRADES (by design — swaps, not rebuilds)
 - Filters: service item, three tiers, washable first tier.
 - The seat: the standard plug means OUR AI upgrades in the
   bay — the body does not change when the brain grows.
+
+JOINT GENERATORS + STATIC GROUND (2026-12-22, the Captain)
+Every one of the 12 joints carries a micro generator: the
+actuator's own motor run as a generator on the braking and
+lowering phases — each movement hands charge back to the
+packs. Recovery, counted honestly: a share of the drive
+energy on the return strokes (her house pattern — the same
+law as her exhaust turbines: recovered, never multiplied).
+And a GROUND for the roaming: conductive foot pads plus a
+drag ground strap keep the chassis bled to earth, so no
+static charge builds up as she roams.
+
+CUSTOM PRESSURE SYSTEM — IN-LINE CUT-OFFS (2026-12-22)
+Every hose run in the coolant loop is a guarded segment:
+- pressure sensors along each line, read by our motherboard;
+- an in-line cut-off valve at BOTH ends of each segment
+  (4 leg manifolds, the board loop, the radiator loop);
+- a blowout shows as a sudden pressure drop — the controller
+  fires the two cut-offs around that segment and seals it
+  off in-line. The loop keeps its coolant, the pump never
+  drains the reservoir onto the ground, and the rest of the
+  system stays pressurized.
+- On any cut-off firing: the seat's law — she sits and waits
+  for the Captain. A sealed segment is a repair, not a wreck.
